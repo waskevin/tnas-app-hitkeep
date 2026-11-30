@@ -4,3 +4,11 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      HITKEEP_PUBLIC_URL: ${HITKEEP_PUBLIC_URL:-http://localhost:10002}
+      HITKEEP_JWT_SECRET: ${HITKEEP_JWT_SECRET:?set-a-long-random-secret}
+    ports:
+      - "10002:8080"
+    volumes:
+      - ./data:/var/lib/hitkeep/data
+      - ./archive:/var/lib/hitkeep/archive
+      - ./backups:/var/lib/hitkeep/backups
