@@ -1,6 +1,7 @@
 # HitKeep for TerraMaster TOS
 
-用于 TerraMaster TOS 的容器应用说明与发布准备材料。
+HitKeep 是自托管的隐私友好网站分析服务，提供 Angular 仪表盘、DuckDB 数据、归档和备份。官方容器监听 8080，NAS 映射端口为 10002；数据、归档和备份分别持久化到 `/var/lib/hitkeep/data`、`/var/lib/hitkeep/archive`、`/var/lib/hitkeep/backups`。
+
 
 ## 应用信息
 
@@ -18,6 +19,3 @@ docker run -d --name hitkeep --restart unless-stopped -e TZ=Asia/Shanghai pascal
 
 ## 状态
 
-- 本地说明材料已准备。
-- TerraMaster 审核：未提交。
-- 本仓库仅用于应用说明与打包准备。
